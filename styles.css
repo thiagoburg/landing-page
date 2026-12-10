@@ -1,0 +1,74 @@
+body {
+    font-family: "Roboto";
+}
+
+button {
+    background-color: #3882F6;
+}
+
+header {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+}
+
+header .logo {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+header .links {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+#hero {
+    background-color: #1F2937;
+    display: flex;
+}
+
+#hero h1 {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+#hero p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+#hero img {
+    height: 250px;
+}
+
+#information .container {
+    display: flex;
+}
+
+#information h1 {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+#information img{
+    height: 100px;
+}
+
+#quote {
+    background-color: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+#cta div {
+    background-color: #3882F6;
+}
+
+footer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+}
