@@ -1,25 +1,32 @@
-body {
-    font-family: "Roboto";
+* {
+    box-sizing: border-box;
 }
 
-button {
-    background-color: #3882F6;
+body {
+    font-family: "Roboto", sans-serif;
+    margin: 0;  
+    padding: 0;
+    line-height: 1.5;
 }
 
 header {
     background-color: #1F2937;
     display: flex;
     justify-content: space-between;
+    padding: 15px;
+    align-items: center;
 }
 
 header .logo {
     font-size: 24px;
     color: #F9FAF8;
+    font-weight: 900;
 }
 
 header .links {
-    font-size: 18px;
-    color: #E5E7EB;
+    display: flex;
+    gap: 15px;
+    font-weight: 400;
 }
 
 #hero {
@@ -71,4 +78,14 @@ header .links {
 footer {
     background-color: #1F2937;
     color: #F9FAF8;
+}
+
+a {
+  color: #E5E7EB;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+button {
+    background-color: #3882F6;
 }
