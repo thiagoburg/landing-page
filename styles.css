@@ -9,6 +9,18 @@ body {
     line-height: 1.5;
 }
 
+
+
+
+
+
+
+
+
+
+
+
+
 header {
     background-color: #1F2937;
     display: flex;
@@ -21,47 +33,114 @@ header .logo {
     font-size: 24px;
     color: #F9FAF8;
     font-weight: 900;
+    margin-left: 185px;
 }
 
 header .links {
     display: flex;
     gap: 15px;
     font-weight: 400;
+    margin-right: 185px;
 }
+
+
+
+
+
+
+
+
+
+
+
 
 #hero {
     background-color: #1F2937;
     display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-#hero h1 {
+#hero .text {
+    display: flex;
+    flex-direction: column;
+    margin: 100px;
+    margin-left: 200px;
+    gap: 20px;
+}
+
+#hero .first-text {
     font-size: 48px;
     color: #F9FAF8;
     font-weight: 900;
 }
 
-#hero p {
+#hero .secondary-text {
     font-size: 18px;
     color: #E5E7EB;
+    width: 600px;
 }
 
 #hero img {
     height: 250px;
+    width: 600px;
+    margin: 100px;
+    margin-right: 200px;
+    border-radius: 8px;
+}
+
+#hero button {
+    height: 50px;
+    width: 90px;
+    border: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+#information .first-text {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: center;
+    margin: 50px;
 }
 
 #information .container {
     display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 50px;
+    
 }
 
-#information h1 {
-    font-size: 36px;
-    color: #1F2937;
-    font-weight: 900;
+#information .container div {
+    width: 200px;
 }
 
 #information img{
-    height: 100px;
+    width: 200px;
+    border-radius: 8px;
 }
+
+
+
+
+
+
+
+
+
 
 #quote {
     background-color: #E5E7EB;
@@ -69,16 +148,65 @@ header .links {
     color: #1F2937;
     font-weight: 300;
     font-style: italic;
+    padding: 100px;
+    text-align: center;
+    margin: 0px;
 }
 
-#cta div {
-    background-color: #3882F6;
+#quote .who {
+    text-align: right;
+    margin-right: 200px;
 }
+
+
+
+
+
+
+
+#cta .container {
+    background-color: #3882F6;
+    margin: 80px;
+    border-radius: 8px;
+    display: flex;
+    color: #E5E7EB;
+    justify-content: space-around;
+    padding: 50px;
+    align-items: center;
+    font-size: larger;
+}
+
+#cta .first-text {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#cta button {
+    height: 40px;
+    border: 2px solid white;
+}
+
+
+
+
+
+
 
 footer {
     background-color: #1F2937;
     color: #F9FAF8;
+    margin: 0px;
+    text-align: center;
+    padding: 10px;
 }
+
+
+
+
+
+
+
+
 
 a {
   color: #E5E7EB;
@@ -88,4 +216,8 @@ a {
 
 button {
     background-color: #3882F6;
+    color: #F9FAF8;
+    font-weight: 600;
+    font-size: medium;
+    border-radius: 8px;
 }
