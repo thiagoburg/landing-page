@@ -9,18 +9,6 @@ body {
     line-height: 1.5;
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
 header {
     position: fixed;
     top: 0;
@@ -47,17 +35,6 @@ header .links {
     font-weight: 400;
     margin-right: 185px;
 }
-
-
-
-
-
-
-
-
-
-
-
 
 #hero {
     background-color: #1F2937;
@@ -100,17 +77,6 @@ header .links {
     border: none;
 }
 
-
-
-
-
-
-
-
-
-
-
-
 #information .first-text {
     font-size: 36px;
     color: #1F2937;
@@ -138,15 +104,6 @@ header .links {
     border-radius: 8px;
 }
 
-
-
-
-
-
-
-
-
-
 #quote {
     background-color: #E5E7EB;
     font-size: 36px;
@@ -162,12 +119,6 @@ header .links {
     text-align: right;
     margin-right: 200px;
 }
-
-
-
-
-
-
 
 #cta .container {
     background-color: #3882F6;
@@ -191,12 +142,6 @@ header .links {
     border: 2px solid white;
 }
 
-
-
-
-
-
-
 footer {
     background-color: #1F2937;
     color: #F9FAF8;
@@ -204,14 +149,6 @@ footer {
     text-align: center;
     padding: 10px;
 }
-
-
-
-
-
-
-
-
 
 a {
   color: #E5E7EB;
