@@ -1,3 +1,3 @@
 # landing-page
 
-hi! this is my first landing page project for the odin project
+hi! in this project im building a landing page
